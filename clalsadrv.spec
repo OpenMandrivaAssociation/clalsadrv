@@ -7,9 +7,9 @@
 Name:		%{name}
 Summary:	C++ access library for ALSA
 Version:	2.0.0
-Release:	3
+Release:	4
 Source:		http://www.kokkinizita.net/linuxaudio/downloads/%{name}-%{version}.tar.bz2
-URL:		https://www.kokkinizita.net/linuxaudio/
+URL:		https://kokkinizita.linuxaudio.org/linuxaudio/index.html
 License:	GPLv2
 Group:		System/Libraries
 BuildRequires:	make
